@@ -24,7 +24,7 @@ public class MobRendererFarlander extends MobRenderer<MobFarlander> {
 	@Override
 	protected @Nullable StaticEntityModel getAndSetupModelForLayer(@NotNull MobFarlander entity, float brightness, float partialTick, int layer) {
 		if (layer == 1) {
-			this.bindTexture("/assets/farlanders/textures/entity/eyes/eyes.png");
+			this.bindTexture("/assets/farlanders/textures/entity/farlander/farlander_eyes.png");
 			GLRenderer.setLightmapCoord2i(15, 15);
 			GLRenderer.enableState(State.BLEND);
 			GLRenderer.setBlendFunc(BlendFactor.SRC_ALPHA, BlendFactor.ONE_MINUS_SRC_ALPHA);

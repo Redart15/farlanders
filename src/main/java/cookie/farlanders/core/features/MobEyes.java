@@ -18,12 +18,12 @@ public class MobEyes extends MobMonster {
 
 	public MobEyes(World world) {
 		super(world);
-		textureIdentifier = NamespaceID.fromPool(MOD_ID, "eyes");
-		scoreValue = 0;
-		setSize(1.4f, 1.4f);
-		heartsHalvesLife = 1;
-		moveSpeed = 0;
-		attackStrength = 0;
+		this.setTextureIdentifier(MOD_ID, "eyes");
+		this.scoreValue = 0;
+		this.setSize(1.4f, 1.4f);
+		this.heartsHalvesLife = 1;
+		this.moveSpeed = 0;
+		this.attackStrength = 0;
 	}
 
 	@Override
